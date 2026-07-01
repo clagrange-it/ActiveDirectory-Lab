@@ -15,7 +15,7 @@ Ce projet présente la mise en place d'un environnement Active Directory réalis
 ## Compétences mises en œuvre
 
 - Installation de Windows Server
-- Création d'un domaine Active Directory
+- Création d'un domaine Active Directory et promotion du serveur en Contrôleur de Domaine
 - Gestion des utilisateurs et des groupes
 - Configuration du DNS
 - Intégration d'un poste client au domaine
